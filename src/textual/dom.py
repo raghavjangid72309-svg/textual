@@ -147,7 +147,7 @@ class DOMNode(MessagePump):
     BINDING_GROUP_TITLE: str | None = None
     """Title of widget used where bindings are displayed (such as in the key panel)."""
 
-    BINDINGS: ClassVar[list[BindingType]] = []
+    BINDINGS: ClassVar[Sequence[BindingType]] = []
     """A list of key bindings."""
 
     # Indicates if the CSS should be automatically scoped

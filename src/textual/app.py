@@ -451,7 +451,7 @@ class App(Generic[ReturnType], DOMNode):
     """The maximum number of seconds between clicks to upgrade a single click to a double click, 
     a double click to a triple click, etc."""
 
-    BINDINGS: ClassVar[list[BindingType]] = [
+    BINDINGS: ClassVar[Sequence[BindingType]] = [
         Binding(
             "ctrl+q",
             "quit",

@@ -629,7 +629,7 @@ class CommandPalette(SystemModalScreen[None]):
     }
     """
 
-    BINDINGS: ClassVar[list[BindingType]] = [
+    BINDINGS: ClassVar[Sequence[BindingType]] = [
         Binding(
             "ctrl+end, shift+end",
             "command_list('last')",

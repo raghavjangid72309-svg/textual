@@ -85,7 +85,7 @@ class RadioSet(VerticalScroll, can_focus=True, can_focus_children=False):
     }
     """
 
-    BINDINGS: ClassVar[list[BindingType]] = [
+    BINDINGS: ClassVar[Sequence[BindingType]] = [
         Binding("down,right", "next_button", "Next option", show=False),
         Binding("enter,space", "toggle_button", "Toggle", show=False),
         Binding("up,left", "previous_button", "Previous option", show=False),

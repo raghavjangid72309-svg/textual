@@ -521,7 +521,7 @@ class Tree(Generic[TreeDataType], ScrollView, can_focus=True):
     ICON_NODE_EXPANDED = "▼ "
     """Unicode 'icon' to use for an expanded node."""
 
-    BINDINGS: ClassVar[list[BindingType]] = [
+    BINDINGS: ClassVar[Sequence[BindingType]] = [
         Binding("shift+left", "cursor_parent", "Cursor to parent", show=False),
         Binding(
             "shift+right",

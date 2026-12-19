@@ -26,7 +26,7 @@ class Switch(Widget, can_focus=True):
     that enable more customization.
     """
 
-    BINDINGS: ClassVar[list[BindingType]] = [
+    BINDINGS: ClassVar[Sequence[BindingType]] = [
         Binding("enter,space", "toggle_switch", "Toggle", show=False),
     ]
     """

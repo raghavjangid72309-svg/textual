@@ -32,7 +32,7 @@ class ToggleButton(Static, can_focus=True):
     """
 
     ALLOW_SELECT = False
-    BINDINGS: ClassVar[list[BindingType]] = [
+    BINDINGS: ClassVar[Sequence[BindingType]] = [
         Binding("enter,space", "toggle_button", "Toggle", show=False),
     ]
     """
